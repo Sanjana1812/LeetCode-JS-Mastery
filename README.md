@@ -11,3 +11,15 @@ Key Concept: Higher-Order Functions. The outer function returns the inner functi
 
 My Real-World Analogy
 Think of a Vending Machine Factory. The outer function builds the machine. Once the machine is built and shipped, it doesn't matter what button the customer presses—it always returns "Hello World".
+
+
+Question:
+Write a function createHelloWorld. It should return a new function that always returns "Hello World".
+
+Solution:
+function createHelloWorld() {
+    function f() {       // subfunction (f)
+        return "Hello World";   // output
+    }
+    return f;            // returns the sub function to main program 
+}
